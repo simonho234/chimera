@@ -1,12 +1,15 @@
 {
-  "treasury_usd": 1032.333187999093,
-  "total_revenue": 4927.822687999093,
+  "treasury_usd": 0.0,
+  "total_revenue": 0.0,
   "total_costs": 0.0,
   "children_agents": [
-    "971bd441",
-    "89ce541c",
-    "1548cf0c"
+    "seo_farm",
+    "social_operator",
+    "product_scout"
   ],
   "milestones": [],
-  "last_cycle": "2026-04-24T04:24:30.302836"
+  "last_cycle": "2026-04-24T08:08:05.990174",
+  "created": "2026-04-24T13:45:00",
+  "version": 2,
+  "note": "v2: All numbers are REAL. No simulation."
 }
