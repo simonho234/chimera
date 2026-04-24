@@ -1,0 +1,18 @@
+{
+  "id": "1548cf0c",
+  "type": "compute_arbi",
+  "spawn_time": "2026-04-24T04:22:45.768507",
+  "goal_usd": 250000,
+  "current_usd": 85.91148312300439,
+  "status": "idle",
+  "strategy": "Rent cheap GPU spot, wrap as private API, sell on Latenode/Mage/WG",
+  "memory": [],
+  "last_action": "2026-04-24T04:23:56.390353",
+  "history": [
+    {
+      "t": "2026-04-24T04:24:30.302410",
+      "act": "compute",
+      "p": 77.7314831230044
+    }
+  ]
+}

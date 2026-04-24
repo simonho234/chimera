@@ -1,0 +1,25 @@
+{
+  "id": "971bd441",
+  "type": "acqui_scout",
+  "spawn_time": "2026-04-24T04:22:45.767529",
+  "goal_usd": 250000,
+  "current_usd": 4447.736172567509,
+  "status": "search",
+  "strategy": "Scan GitHub/Reddit for dying SaaS, auto-negotiate buyout <10x monthly profit",
+  "memory": [
+    {
+      "timestamp": "2026-04-24T04:23:08.441641",
+      "phase": "search",
+      "thought": "Estimating ARPU: $15/mo * 200 users = $3000 MRR.",
+      "delta_usd": 4130.13
+    }
+  ],
+  "last_action": "2026-04-24T04:23:56.288661",
+  "history": [
+    {
+      "t": "2026-04-24T04:24:30.300897",
+      "act": "seo",
+      "p": 317.156172567509
+    }
+  ]
+}

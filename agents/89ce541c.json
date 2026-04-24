@@ -1,0 +1,27 @@
+{
+  "id": "89ce541c",
+  "type": "seo_parasite",
+  "spawn_time": "2026-04-24T04:22:45.768036",
+  "goal_usd": 250000,
+  "current_usd": 394.1750323085796,
+  "status": "idle",
+  "strategy": "Generate 10k SEO pages from Reddit pain-points, auto-syndicate to Google",
+  "memory": [
+    {
+      "timestamp": "2026-04-24T04:23:29.139611",
+      "action": "parasite_deployed",
+      "keyword": "How to automate Twitter posts for free?",
+      "url": "https://chimera-seo.pages.dev/how-to-automate-twitter-posts-for-free.html",
+      "traffic_today": 703,
+      "earnings_today": 209.85
+    }
+  ],
+  "last_action": "2026-04-24T04:23:56.492397",
+  "history": [
+    {
+      "t": "2026-04-24T04:24:30.301711",
+      "act": "seo",
+      "p": 174.44503230857964
+    }
+  ]
+}
